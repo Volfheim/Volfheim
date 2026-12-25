@@ -1,35 +1,69 @@
-<img src="assets/hero.svg" alt="Volfheim — утилиты для повседневной работы в Windows" width="1200">
+<img src="assets/hero-ru.svg" width="100%" alt="Volfheim — Windows, сети и Android">
 
-[English](README.md) · **Русский**
+[English](README.md) &nbsp; · &nbsp; **Русский**
 
-Разрабатываю и поддерживаю утилиты для Windows на **C# и Python** — инструменты для повседневных задач, которые хочется решать удобнее. Здесь публикую их исходники, релизы и дальнейшие доработки.
+Пишу и поддерживаю утилиты для Windows на **Python и C#**. Ещё работаю с локальными сетями и разрабатываю модули для Android. Здесь собрал свои проекты, исходники и релизы.
 
-## Мои программы
+## [Binity](https://github.com/Volfheim/Binity)
 
-<table>
-<tr>
-<td width="33%" valign="top"><h3>SmartAudioSwitcher</h3><p>Аудиоустройства, медиаклавиши и состояние микрофона в одном месте.</p><p><strong>C# · WPF · Core Audio</strong></p><a href="https://github.com/Volfheim/SmartAudioSwitcher"><img src="assets/smart-audio-switcher.png" width="260" alt="Интерфейс устройств и настроек SmartAudioSwitcher"></a><p><a href="https://github.com/Volfheim/SmartAudioSwitcher">Открыть проект →</a><br><a href="https://github.com/Volfheim/SmartAudioSwitcher/releases/latest">Скачать для Windows</a></p></td>
-<td width="33%" valign="top"><h3>V-Link</h3><p>Передача файлов между ПК и подключение телефона через браузер.</p><p><strong>Python · PyQt6 · aiohttp</strong></p><a href="https://github.com/Volfheim/V-Link"><img src="assets/v-link.png" width="260" alt="Интерфейс V-Link с демонстрационными устройствами"></a><p><a href="https://github.com/Volfheim/V-Link">Открыть проект →</a><br><a href="https://github.com/Volfheim/V-Link/releases/latest">Скачать для Windows</a></p></td>
-<td width="33%" valign="top"><h3>Binity</h3><p>Корзина Windows под рукой — управление прямо из системного трея.</p><p><strong>Python · PyQt6 · Windows APIs</strong></p><a href="https://github.com/Volfheim/Binity"><img src="assets/binity.png" width="260" alt="Диалоги Binity и элементы управления в трее"></a><p><a href="https://github.com/Volfheim/Binity">Открыть проект →</a><br><a href="https://github.com/Volfheim/Binity/releases/latest">Скачать для Windows</a></p></td>
-</tr>
-</table>
+[v3.4.2](https://github.com/Volfheim/Binity/releases/tag/v3.4.2) · Python · PyQt6 · Windows API · [Скачать&nbsp;↗](https://github.com/Volfheim/Binity/releases/latest)
 
-<sub>Настоящие интерфейсы с демонстрационными данными; изображение Binity объединяет несколько диалогов. Скриншоты показывают интерфейс, а не результаты измерений производительности.</sub>
+Корзину можно убрать с рабочего стола и всё равно видеть, как она заполняется. В трее Windows у Binity для этого пять значков. Наведи курсор, чтобы узнать размер, или открой корзину двойным щелчком.
 
-## Над чем работаю
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/binity-ru-light.png">
+  <img src="assets/binity-ru.png" width="100%" alt="Меню трея, настройки, подтверждение очистки и окно «О программе» в Binity 3.4.2">
+</picture>
 
-- **Поведение desktop-приложений:** восстановление аудиоустройств, глобальные горячие клавиши, работа из трея и сохранение настроек между запусками.
-- **Передача файлов:** поиск в локальной сети, асинхронный ввод-вывод, доступ через браузер телефона и совместимость версий.
-- **Сопровождение:** регрессионные тесты, воспроизводимые инструкции сборки и понятная документация на английском и русском.
+Binity проверяет состояние корзины в фоне. Если запустить обновление во время очистки, программа дождётся её завершения и только потом установит новую версию.
+
+## [V-Link](https://github.com/Volfheim/V-Link)
+
+[v2.4.10](https://github.com/Volfheim/V-Link/releases/tag/v2.4.10) · Python · PyQt6 · aiohttp · [Скачать&nbsp;↗](https://github.com/Volfheim/V-Link/releases/latest)
+
+Перетащи папку проекта в окно V-Link, чтобы отправить её на другой ПК с сохранением структуры каталогов. Чтобы передать фото с телефона или забрать документ, отсканируй QR-код. На телефоне достаточно браузера.
+
+<img src="assets/v-link-ru.png" width="100%" alt="Окно V-Link на ПК и список файлов в браузере телефона с демонстрационными данными">
+
+<sub>Окно Windows и страница в браузере телефона. Устройства, файлы и ход передачи показаны на примере.</sub>
+
+## [Smart Audio Switcher](https://github.com/Volfheim/SmartAudioSwitcher)
+
+[v3.1.3](https://github.com/Volfheim/SmartAudioSwitcher/releases/tag/v3.1.3) · C# · WPF · Core Audio · [Скачать&nbsp;↗](https://github.com/Volfheim/SmartAudioSwitcher/releases/latest)
+
+Для звонков — наушники, для фильмов — колонки. Каждому устройству можно назначить горячие клавиши или настроить переключение звука по активному приложению. Отдельная комбинация отключает микрофон.
+
+<details>
+<summary>Показать устройства, горячие клавиши и правила для приложений</summary>
+
+![Настройки Smart Audio Switcher с примерами устройств и горячих клавиш](assets/smart-audio-switcher.png)
+
+</details>
+
+## Сети и Android
+
+### [Overseer Network](https://github.com/Volfheim/OverseerNetwork)
+
+Локальная панель показывает серверы на 3D-глобусе. Можно проверить нагрузку на процессор и расход памяти, а перед перезапуском службы — просмотреть план действий.
+
+<details>
+<summary>Посмотреть глобус с 18 демонстрационными узлами</summary>
+
+![Глобус Overseer Network с демонстрационными узлами](assets/overseer.gif)
+
+</details>
+
+### Модули Magisk
+
+- **[VPN To Hotspot](https://github.com/Volfheim/vpn-to-hotspot)** · [v1.5](https://github.com/Volfheim/vpn-to-hotspot/releases/tag/v1.5) направляет IPv4-трафик подключённых устройств через VPN на телефоне. Раздача по USB проверена. Для Wi-Fi ещё нужна сквозная проверка на реальном устройстве.
+- **[AI Unlock](https://github.com/Volfheim/AI_Unlock)** · [v4.5](https://github.com/Volfheim/AI_Unlock/releases/tag/v4.5) по запросу обновляет `hosts` для доступа к ИИ-сервисам и блокировки рекламы. Проверяет данные и сохраняет резервную копию.
 
 ## Вклад в другие проекты
 
-Предложил **систему локализации и русский перевод** интерфейса Quickshell в [ilyamiro/imperative-dots](https://github.com/ilyamiro/imperative-dots): переключение языка, форматирование дат и перевод уведомлений.
+Для [imperative-dots](https://github.com/ilyamiro/imperative-dots) я предложил переключение языка и русский перевод оболочки Quickshell, включая даты и уведомления.
 
-[Посмотреть вклад — PR #66 →](https://github.com/ilyamiro/imperative-dots/pull/66) · [Мой fork](https://github.com/Volfheim/imperative-dots)
-
-Предложение остаётся открытым и не влито; исходный проект архивирован. Оригинальное окружение рабочего стола — работа авторов upstream.
+[PR #66](https://github.com/ilyamiro/imperative-dots/pull/66) остаётся открытым. Авторы архивировали репозиторий, не включив эти изменения. [Мой форк ↗](https://github.com/Volfheim/imperative-dots)
 
 ---
 
-Нашли ошибку или есть идея? Создайте issue в нужном проекте. Инструкции запуска, ограничения и актуальные загрузки находятся в каждом репозитории.
+Нашёл ошибку? Открой issue в репозитории проекта. Укажи версию программы и шаги, которые помогут повторить проблему.
